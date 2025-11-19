@@ -23,7 +23,7 @@ const [review,setReview]=useState("");
   }, []);
 
  async function reviewcode(){
-const response = await axios.post("http://localhost:3000/ai/review",{codedata})
+const response = await axios.post("https://ai-code-review-backend-rouge.vercel.app/ai/review",{codedata})
  console.log(response.data);
  setReview(response.data);
 }
